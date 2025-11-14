@@ -1,0 +1,49 @@
+2025-01-15 08:00:12 [INFO] Sistema iniciado com sucesso
+2025-01-15 08:05:23 [INFO] Usuario admin realizou login com sucesso do IP 192.168.1.50
+2025-01-15 08:10:45 [INFO] Arquivo config.yaml foi lido
+2025-01-15 08:15:33 [WARNING] Tentativa de acesso ao diretorio /etc sem permissao adequada
+2025-01-15 08:20:01 [INFO] Backup automatico iniciado
+2025-01-15 08:25:18 [INFO] Usuario joao.silva acessou o dashboard
+2025-01-15 08:30:22 [ERROR] Falha na autenticacao do usuario desconhecido do IP 203.0.113.42
+2025-01-15 08:35:44 [ERROR] Segunda tentativa de login falhou para usuario desconhecido do IP 203.0.113.42
+2025-01-15 08:40:11 [CRITICAL] Multiplas falhas de autenticacao detectadas do IP 203.0.113.42 - possivel ataque de forca bruta
+2025-01-15 08:45:28 [WARNING] Acesso negado ao arquivo /etc/passwd pelo usuario web-service
+2025-01-15 08:50:05 [INFO] Sistema de monitoramento reportou status normal
+2025-01-15 08:55:39 [INFO] Backup automatico concluido com sucesso
+2025-01-15 09:00:17 [INFO] Usuario maria.santos realizou logout
+2025-01-15 09:05:42 [WARNING] Tentativa de acesso a porta nao autorizada 22 do IP 198.51.100.89
+2025-01-15 09:10:55 [ERROR] Firewall bloqueou conexao suspeita do IP 198.51.100.89
+2025-01-15 09:15:31 [CRITICAL] Detectada tentativa de SQL injection no formulario de login
+2025-01-15 09:20:08 [INFO] Patch de seguranca aplicado com sucesso
+2025-01-15 09:25:44 [INFO] Usuario admin alterou configuracoes de seguranca
+2025-01-15 09:30:19 [WARNING] Taxa de requisicoes anormalmente alta detectada do IP 192.0.2.146
+2025-01-15 09:35:52 [ERROR] Servico de API respondeu com timeout
+2025-01-15 09:40:27 [INFO] Servico de API reiniciado automaticamente
+2025-01-15 09:45:13 [INFO] Usuario carlos.oliveira fez upload de arquivo relatorio.pdf
+2025-01-15 09:50:38 [WARNING] Arquivo suspeito detectado em quarentena: malware_sample.exe
+2025-01-15 09:55:41 [CRITICAL] Ransomware detectado e bloqueado no diretorio /home/user/downloads
+2025-01-15 10:00:16 [INFO] Sistema de antivirus atualizado para versao 2.3.1
+2025-01-15 10:05:29 [INFO] Scan completo do sistema iniciado
+2025-01-15 10:10:55 [WARNING] Certificado SSL expira em 30 dias
+2025-01-15 10:15:42 [INFO] Usuario ana.costa acessou documentos confidenciais
+2025-01-15 10:20:11 [ERROR] Tentativa de escalacao de privilegios detectada do usuario guest
+2025-01-15 10:25:37 [CRITICAL] Acesso root nao autorizado tentado por conta comprometida
+2025-01-15 10:30:03 [INFO] Conta suspeita bloqueada automaticamente
+2025-01-15 10:35:28 [INFO] Alerta de seguranca enviado para administradores
+2025-01-15 10:40:51 [INFO] Sessao do usuario pedro.alves expirou por inatividade
+2025-01-15 10:45:14 [INFO] Rotacao de logs executada com sucesso
+2025-01-15 10:50:39 [WARNING] Disco com 85% de capacidade utilizada
+2025-01-15 10:55:02 [INFO] Limpeza automatica de arquivos temporarios iniciada
+2025-01-15 11:00:27 [INFO] Usuario fernanda.lima realizou login com sucesso
+2025-01-15 11:05:48 [WARNING] VPN desconectada inesperadamente para usuario remoto
+2025-01-15 11:10:13 [ERROR] Falha na sincronizacao com servidor de backup
+2025-01-15 11:15:35 [INFO] Servidor de backup reconectado
+2025-01-15 11:20:59 [CRITICAL] Data breach tentado - vazamento de dados bloqueado pelo DLP
+2025-01-15 11:25:22 [INFO] Politicas de seguranca aplicadas com sucesso
+2025-01-15 11:30:46 [INFO] Auditoria de seguranca agendada para 2025-01-20
+2025-01-15 11:35:11 [WARNING] Comportamento anomalo detectado no trafego de rede
+2025-01-15 11:40:34 [INFO] Sistema de deteccao de intrusao ativado
+2025-01-15 11:45:58 [ERROR] Porta 3389 escaneada por origem externa
+2025-01-15 11:50:21 [CRITICAL] Exploit conhecido detectado - CVE-2024-1234
+2025-01-15 11:55:47 [INFO] Patch de emergencia aplicado para CVE-2024-1234
+2025-01-15 12:00:10 [INFO] Sistema reiniciado para aplicar atualizacoes criticas

@@ -1,0 +1,14 @@
+classification:
+  thresholds:
+    low: 0.3
+    medium: 0.6
+    high: 0.8
+  
+  keywords:
+    high_risk:
+      - "ataque"
+      - "brute force"
+      - "unauthorized"
+    medium_risk:
+      - "failed login"
+      - "access denied"
